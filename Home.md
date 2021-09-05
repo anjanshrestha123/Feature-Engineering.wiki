@@ -93,7 +93,7 @@ c. Train-test split: For testing the models on unseen data.<br/>
 d. Text representation: For using of TF-IDF scores to represent text.<br/>
 
 **Observation:**
-	After running the Feature Engineering python file, text has been cleaned, categories have been coded, models have been trained/tested and texts have been represented. Also, pickle files have been generated for further processing.
+	After running the Feature Engineering python file, text has been cleaned, categories have been coded, training/testing have been created and texts have been represented. Also, pickle files have been generated for further processing.
 
 **Screenshots:**
 <p>
@@ -102,25 +102,34 @@ d. Text representation: For using of TF-IDF scores to represent text.<br/>
 </p>
 <br/>
 
-**3. Feature Engineering:**
+**4. Model Training:**
 
 **Steps:**
-Using the pickle file generated with previous step, we have ran the python file for doing feature processing. We have following 4 steps to perform this processing.
-<br/>
-a. Text Cleaning and Prepartion: For cleaning special characters, downcasing, punctuation signs. possessive pronouns and stop words removal and lemmatization.<br/>
-b. Label coding: For creation of a dictionary to map each category to a code (0 for opportunities and 1 for challenges).<br/>
-c. Train-test split: For testing the models on unseen data.<br/>
-d. Text representation: For using of TF-IDF scores to represent text.<br/>
+Using the pickle files generated with previous step, we have ran two models for training i.e SVN and KNN.
 
 **Observation:**
-	After running the Feature Engineering python file, text has been cleaned, categories have been coded, models have been trained/tested and texts have been represented. Also, pickle files have been generated for further processing.
+	We observed that the dataset we were using were small but we were able to test it. And pickle files were created for future use.
 
 **Screenshots:**
 <p>
-  <img src=https://user-images.githubusercontent.com/36919029/132144682-6a372a4f-82d7-419f-b885-0d57a9e91666.png>
-  <i>Challenges Category</i>
+  <img src=https://user-images.githubusercontent.com/36919029/132144820-5355f518-36de-432f-8a74-c680a552d2bd.png>
+  <i>SVM - Accuracy</i>
 </p>
 <br/>
-
+<p>
+  <img src=https://user-images.githubusercontent.com/36919029/132144821-d25f9d36-d701-4bef-854b-2f6cfd24d722.png>
+  <i>SVM - Confusion Matrix</i>
+</p>
+<br/>
+<p>
+  <img src=https://user-images.githubusercontent.com/36919029/132144879-dac11ff2-53fc-4d8d-accc-b1928db6c52a.png>
+  <i>KNN - Accuracy</i>
+</p>
+<br/>
+<p>
+  <img src=https://user-images.githubusercontent.com/36919029/132144878-e8ff5e54-1ce7-488e-bf9e-4dd4e695a3a8.png>
+  <i>KNN - Confusion Matrix</i>
+</p>
+<br/>
 
 
